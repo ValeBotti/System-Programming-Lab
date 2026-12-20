@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="FileMaker/FileMaker.csproj" />
   <Project Path="FileSeparatorFinder/FileSeparatorFinder.csproj" />
 </Solution>
